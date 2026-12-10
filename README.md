@@ -73,9 +73,11 @@ Combina un servidor **Java 21/Spring Boot y PostgreSQL** con nueve clientes Angu
 
 ### 🛠️ [SIABUC Helpdesk](https://github.com/rodolfo99/helpdesk-siabuc)
 
-Sistema de soporte técnico institucional con **Spring Boot, Angular y PostgreSQL**. La **versión documentada 1.8.5** gestiona casos con cinco estados, usuarios y roles, SLA, comentarios y archivos, pólizas, cobranza, pagos y minutos de atención independientes por correo y escritorio remoto. Incluye asignación de horas predeterminadas y adicionales por licencia, con historial de movimientos.
+Sistema de soporte técnico institucional con **Spring Boot, Angular y PostgreSQL**. La **versión 1.9.3** permite gestionar tickets en cinco estados, con comentarios, adjuntos y seguimiento de plazos (SLA). Cada licencia tiene dos bolsas de tiempo independientes, una para correo y otra para escritorio remoto. El personal registra manualmente los minutos de cada atención y el sistema los descuenta de la bolsa correspondiente.
 
-**Documentación:** [README actualizado](https://github.com/rodolfo99/helpdesk-siabuc/blob/main/README.md) · [Manual integrado 1.8.5](https://github.com/rodolfo99/helpdesk-siabuc/blob/main/docs/MANUAL-EXTENDIDO-LICENCIAS.md) · [Actualización 1.8.5](https://github.com/rodolfo99/helpdesk-siabuc/blob/main/docs/VERSION-1.8.5.md) · [Estados y migración 1.8.3](https://github.com/rodolfo99/helpdesk-siabuc/blob/main/docs/VERSION-1.8.3.md) · [Licencias y horas](https://github.com/rodolfo99/helpdesk-siabuc/blob/main/docs/LICENCIAS-HORAS.md).
+Desde **Notificaciones**, el administrador configura el correo saliente con SMTP externo o Postfix interno y elige entre el perfil web y los valores de `.env`. La distribución incluye seis pares de lanzadores para Linux (`.sh`) y Windows (`.bat`), entre ellos los de configuración, compilación y arranque.
+
+**Documentación:** [Notas de la versión 1.9.3](https://github.com/rodolfo99/helpdesk-siabuc/blob/main/docs/VERSION-1.9.3.md) · [Alcance actual](https://github.com/rodolfo99/helpdesk-siabuc/blob/main/docs/ALCANCE-ACTUAL.md) · [Manual de uso](https://github.com/rodolfo99/helpdesk-siabuc/blob/main/docs/MANUAL-USUARIO.md) · [Configuración SMTP](https://github.com/rodolfo99/helpdesk-siabuc/blob/main/docs/SMTP-WEB.md) · [Instalación y operación](https://github.com/rodolfo99/helpdesk-siabuc/blob/main/docs/OPERACION.md).
 
 **Tecnologías:** Java · Spring Boot · Angular · PostgreSQL · Docker Compose
 
@@ -189,7 +191,7 @@ Proyecto semilla de un **MMORPG 3D inspirado en Sword Art Online**, con servidor
 |---|---|---|
 | [Marc2BF](https://github.com/rodolfo99/Marc2BF) | MARC21 → BIBFRAME | Java, RDF, BIBFRAME, Docker |
 | [BiblioFrame](https://github.com/rodolfo99/bibliocatalogador) | Catalogación BIBFRAME, edición MARC21, gestión bibliotecaria, repositorio digital y OPAC | Java, Spring Boot, Angular, PostgreSQL, RDF, Docker Compose |
-| [SIABUC Helpdesk](https://github.com/rodolfo99/helpdesk-siabuc) | Soporte institucional, estados de casos, pólizas, cobranza y horas por licencia | Java, Spring Boot, Angular, PostgreSQL, Docker Compose |
+| [SIABUC Helpdesk](https://github.com/rodolfo99/helpdesk-siabuc) | Tickets y SLA, pólizas, bolsas de tiempo por licencia y configuración SMTP | Java, Spring Boot, Angular, PostgreSQL, Docker Compose |
 | [Spring Data GraphDB](https://github.com/rodolfo99/Spring-Data-GraphDB) | Web Semántica / RDF | Spring Boot, GraphDB, RDF4J, Angular |
 | [CRUD Solr](https://github.com/rodolfo99/CRUD-Solr-con-cliente-angular) | Búsqueda | Spring Boot, Apache Solr, Angular |
 | [CRUD Neo4j](https://github.com/rodolfo99/CRUD-LIBROS-NEO4J) | Grafos | Spring Data Neo4j, Neo4j, Angular |
