@@ -59,6 +59,18 @@ Conversor en **Java 21** de registros MARC21 bibliográficos a **BIBFRAME/RDF**,
 
 ---
 
+### 📖 [BiblioFrame — Catalogación y gestión bibliotecaria](https://github.com/rodolfo99/bibliocatalogador)
+
+Sistema de catalogación y gestión bibliotecaria centrado en **BIBFRAME 2.0**, con organización de obras, instancias, ejemplares y autoridades. La **versión 2.1.0** integra un editor de campos, indicadores y subcampos **MARC21**, intercambio MARCXML/ISO2709 y exportación RDF en Turtle, RDF/XML y JSON-LD, con validación de un perfil SHACL.
+
+Combina un servidor **Java 21/Spring Boot y PostgreSQL** con nueve clientes Angular: **Análisis, Inventario, Préstamos, Consultas, Administración, Adquisiciones, Servicios, Repositorio digital y OPAC**. Incluye scripts `.sh` y `.bat` para compilar y arrancar el sistema completo o sus módulos, y **Docker Compose con compilación desde las fuentes** y comprobaciones de salud de PostgreSQL y Spring.
+
+**Documentación:** [Inicio y uso](https://github.com/rodolfo99/bibliocatalogador/blob/main/README.md) · [Compilación en Linux, Windows y Docker](https://github.com/rodolfo99/bibliocatalogador/blob/main/docs/COMPILACION.md) · [Intercambio BIBFRAME/MARC21](https://github.com/rodolfo99/bibliocatalogador/blob/main/docs/INTERCAMBIO-2.1.md) · [Cobertura funcional](https://github.com/rodolfo99/bibliocatalogador/blob/main/docs/COBERTURA-SIABUC9.md).
+
+**Tecnologías:** Java · Spring Boot · Angular · PostgreSQL · BIBFRAME · MARC21 · RDF · Apache Jena · Maven · Docker Compose
+
+---
+
 ### 🛠️ [SIABUC Helpdesk](https://github.com/rodolfo99/helpdesk-siabuc)
 
 Sistema de soporte técnico institucional con **Spring Boot, Angular y PostgreSQL**. La **versión documentada 1.8.5** gestiona casos con cinco estados, usuarios y roles, SLA, comentarios y archivos, pólizas, cobranza, pagos y minutos de atención independientes por correo y escritorio remoto. Incluye asignación de horas predeterminadas y adicionales por licencia, con historial de movimientos.
@@ -176,6 +188,7 @@ Proyecto semilla de un **MMORPG 3D inspirado en Sword Art Online**, con servidor
 | Proyecto | Enfoque | Tecnologías principales |
 |---|---|---|
 | [Marc2BF](https://github.com/rodolfo99/Marc2BF) | MARC21 → BIBFRAME | Java, RDF, BIBFRAME, Docker |
+| [BiblioFrame](https://github.com/rodolfo99/bibliocatalogador) | Catalogación BIBFRAME, edición MARC21, gestión bibliotecaria, repositorio digital y OPAC | Java, Spring Boot, Angular, PostgreSQL, RDF, Docker Compose |
 | [SIABUC Helpdesk](https://github.com/rodolfo99/helpdesk-siabuc) | Soporte institucional, estados de casos, pólizas, cobranza y horas por licencia | Java, Spring Boot, Angular, PostgreSQL, Docker Compose |
 | [Spring Data GraphDB](https://github.com/rodolfo99/Spring-Data-GraphDB) | Web Semántica / RDF | Spring Boot, GraphDB, RDF4J, Angular |
 | [CRUD Solr](https://github.com/rodolfo99/CRUD-Solr-con-cliente-angular) | Búsqueda | Spring Boot, Apache Solr, Angular |
