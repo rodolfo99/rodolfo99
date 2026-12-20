@@ -33,7 +33,7 @@
       {"@type":"CollegeOrUniversity","name":"Universidad de Colima"},
       {"@type":"CollegeOrUniversity","name":"UNIR México"}
     ],
-    "knowsAbout":["Java","Spring Boot","Angular","PostgreSQL","Neo4j","Apache Solr","RDF","BIBFRAME","Inteligencia artificial"]
+    "knowsAbout":["Java","Spring Boot","Angular","PostgreSQL","Neo4j","Apache Solr","RDF","BIBFRAME","Inteligencia artificial","Sistemas de recomendación","Búsqueda semántica"]
   }
   </script>
 </head>
@@ -57,7 +57,7 @@
         <p class="eyebrow"><span class="eyebrow-line"></span> INGENIERÍA DE SOFTWARE · DATOS · IA</p>
         <h1 id="hero-title">Hola, soy <span>Rodolfo Valencia Rodríguez.</span></h1>
         <p class="lead">Desarrollo aplicaciones y soluciones técnicas con <strong>Java, Spring Boot, Angular, bases de datos e inteligencia artificial</strong>.</p>
-        <p class="intro">Comparto proyectos de código abierto, documentación y ejemplos de integración de sistemas, búsqueda de información y Web Semántica.</p>
+        <p class="intro">Comparto proyectos de código abierto sobre integración de sistemas, búsqueda de información y Web Semántica. En <a href="#lumina">Lúmina</a> puedes explorar cómo se recomienda un libro.</p>
         <div class="actions">
           <a class="button primary" href="#proyectos">Explorar proyectos <span aria-hidden="true">→</span></a>
           <a class="button secondary" href="https://github.com/rodolfo99" target="_blank" rel="noopener noreferrer">Ver GitHub ↗</a>
@@ -97,6 +97,13 @@
         <div class="projects">
           <article class="card featured"><div class="card-head"><span class="tag">JAVA · RDF · BIBFRAME</span><span class="card-arrow" aria-hidden="true">↗</span></div><h3><a href="https://github.com/rodolfo99/Marc2BF">Marc2BF</a></h3><p>Conversor bibliográfico de MARC21 a BIBFRAME/RDF que integra las reglas del motor de Library of Congress. Admite diferentes formatos de entrada y salida.</p><div class="pills"><span>Java 21</span><span>Maven</span><span>RDF</span><span>Docker</span></div></article>
           <article class="card featured"><div class="card-head"><span class="tag">BIBLIOTECAS · BIBFRAME · MARC21</span><span class="card-arrow" aria-hidden="true">↗</span></div><h3><a href="https://github.com/rodolfo99/bibliocatalogador">BiblioFrame</a></h3><p>Sistema de catalogación y gestión bibliotecaria centrado en BIBFRAME 2.0, con editor MARC21 y nueve módulos web que incluyen repositorio digital y OPAC. Incluye compilación y arranque por módulo en Linux y Windows, e imágenes Docker construidas desde las fuentes.</p><div class="pills"><span>Java 21</span><span>Spring Boot</span><span>Angular</span><span>PostgreSQL</span><span>RDF</span><span>Docker Compose</span></div></article>
+          <article class="card featured" id="lumina" aria-labelledby="lumina-title">
+            <div class="card-head"><span class="tag">BIBLIOTECAS · IA APLICADA</span><span class="card-arrow" aria-hidden="true">↗</span></div>
+            <h3 id="lumina-title"><a href="https://github.com/rodolfo99/catalogadorbusc">Lúmina · Recomendador de libros</a></h3>
+            <p>Lúmina 1.3.0 sugiere libros según tus préstamos, tus diez últimas búsquedas y los préstamos de lectores con gustos similares. Puedes comparar cuatro perfiles de prueba y consultar en cada ficha por qué se recomienda un título.</p>
+            <p><a href="https://github.com/rodolfo99/catalogadorbusc/blob/main/guia/detalle.png">Ver captura de «Datos que cuentan»</a> · <a href="https://github.com/rodolfo99/catalogadorbusc/blob/main/guia/LABORATORIO.md">Práctica con Python y SQL</a></p>
+            <div class="pills"><span>Spring Boot</span><span>Angular</span><span>PostgreSQL + pgvector</span><span>Ollama</span><span>Docker Compose</span></div>
+          </article>
           <article class="card featured"><div class="card-head"><span class="tag">FULL STACK · SOPORTE</span><span class="card-arrow" aria-hidden="true">↗</span></div><h3><a href="https://github.com/rodolfo99/helpdesk-siabuc">SIABUC Helpdesk</a></h3><p>Gestiona tickets de soporte con dos bolsas de tiempo por licencia, una para correo y otra para escritorio remoto. Incluye configuración SMTP desde la web y lanzadores para Linux y Windows. <a href="https://github.com/rodolfo99/helpdesk-siabuc/blob/main/docs/VERSION-1.9.3.md">Notas de la versión 1.9.3</a>.</p><div class="pills"><span>Spring Boot</span><span>Angular</span><span>PostgreSQL</span><span>Docker</span></div></article>
           <article class="card"><div class="card-head"><span class="tag">WEB SEMÁNTICA</span><span class="card-arrow" aria-hidden="true">↗</span></div><h3><a href="https://github.com/rodolfo99/Spring-Data-GraphDB">Spring Data GraphDB</a></h3><p>Biblioteca de integración no oficial para GraphDB y RDF4J, con ejemplo Spring Boot, SPARQL y cliente Angular.</p><div class="pills"><span>Java</span><span>RDF4J</span><span>SPARQL</span></div></article>
           <article class="card"><div class="card-head"><span class="tag">VIDEOJUEGOS · IA</span><span class="card-arrow" aria-hidden="true">↗</span></div><h3><a href="https://github.com/rodolfo99/SAO-Aincrad-online-mmrpg">Aincrad MMORPG</a></h3><p>Prototipo de juego multijugador con servidor Java, clientes web y de escritorio, y conversaciones con NPC mediante Ollama de forma opcional.</p><div class="pills"><span>Spring Boot</span><span>Angular</span><span>JavaFX</span><span>Ollama</span></div></article>

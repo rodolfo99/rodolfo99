@@ -4,7 +4,7 @@
 
 ### Ingeniería de software · Java · Spring Boot · Angular · APIs y datos
 
-Desarrollo **aplicaciones web con Java, Spring Boot y Angular**, APIs REST y GraphQL y soluciones con PostgreSQL. Trabajo también con **búsqueda de información, grafos y datos bibliográficos (MARC21, BIBFRAME y RDF)**.
+Desarrollo **aplicaciones web con Java, Spring Boot y Angular**, APIs REST y GraphQL y soluciones con PostgreSQL. Trabajo también con **búsqueda de información, sistemas de recomendación, grafos y datos bibliográficos (MARC21, BIBFRAME y RDF)**.
 
 [![GitHub](https://img.shields.io/badge/GitHub-rodolfo99-181717?logo=github)](https://github.com/rodolfo99)
 ![Java](https://img.shields.io/badge/Java-21-007396?logo=openjdk&logoColor=white)
@@ -42,6 +42,7 @@ Aporto experiencia en el entorno universitario, conocimientos de desarrollo de a
 - 🅰️ Angular, TypeScript y aplicaciones web
 - 🐘 PostgreSQL y persistencia relacional
 - 🔎 Apache Solr y búsqueda de información
+- 📗 Búsqueda semántica y recomendación de libros con Ollama y pgvector
 - 🕸️ Neo4j, GraphDB, RDF y SPARQL
 - 📚 MARC21, BIBFRAME y tecnologías para bibliotecas
 - 🤖 Integración de modelos de lenguaje con Spring AI y Ollama
@@ -68,6 +69,25 @@ Combina un servidor **Java 21/Spring Boot y PostgreSQL** con nueve clientes Angu
 **Documentación:** [Inicio y uso](https://github.com/rodolfo99/bibliocatalogador/blob/main/README.md) · [Compilación en Linux, Windows y Docker](https://github.com/rodolfo99/bibliocatalogador/blob/main/docs/COMPILACION.md) · [Intercambio BIBFRAME/MARC21](https://github.com/rodolfo99/bibliocatalogador/blob/main/docs/INTERCAMBIO-2.1.md) · [Cobertura funcional](https://github.com/rodolfo99/bibliocatalogador/blob/main/docs/COBERTURA-SIABUC9.md).
 
 **Tecnologías:** Java · Spring Boot · Angular · PostgreSQL · BIBFRAME · MARC21 · RDF · Apache Jena · Maven · Docker Compose
+
+---
+
+### 📗 [Lúmina — Recomendador de libros](https://github.com/rodolfo99/catalogadorbusc)
+
+Desarrollé **Lúmina 1.3.0** para comparar métodos de recomendación en una biblioteca con datos ficticios. Puedes cambiar entre cuatro perfiles y ver por separado las sugerencias basadas en los préstamos del lector, en sus **10 búsquedas más recientes** y en los préstamos de lectores con gustos similares. Todos los perfiles comparten las listas de libros más prestados y más buscados.
+
+En el ejemplo, *Datos que cuentan* encabeza las recomendaciones por el préstamo de *Python para todos*. Su ficha explica la similitud entre ambos libros y muestra que cuatro lectores con préstamos en común también pidieron *Datos que cuentan*.
+
+<details>
+<summary>Ver la ficha de «Datos que cuentan» en Lúmina</summary>
+
+![La ficha de Datos que cuentan explica la recomendación según las búsquedas, los préstamos y los gustos de otros lectores](https://raw.githubusercontent.com/rodolfo99/catalogadorbusc/main/guia/detalle.png)
+
+</details>
+
+[Instalación y uso](https://github.com/rodolfo99/catalogadorbusc/blob/main/README.md) · [Recomendaciones por préstamo](https://github.com/rodolfo99/catalogadorbusc/blob/main/guia/mas-recomendaciones.jpg) · [Práctica con Python y SQL](https://github.com/rodolfo99/catalogadorbusc/blob/main/guia/LABORATORIO.md)
+
+**Java 21 · Spring Boot · Angular · PostgreSQL · pgvector · Ollama · Docker Compose**
 
 ---
 
@@ -191,6 +211,7 @@ Proyecto semilla de un **MMORPG 3D inspirado en Sword Art Online**, con servidor
 |---|---|---|
 | [Marc2BF](https://github.com/rodolfo99/Marc2BF) | MARC21 → BIBFRAME | Java, RDF, BIBFRAME, Docker |
 | [BiblioFrame](https://github.com/rodolfo99/bibliocatalogador) | Catalogación BIBFRAME, edición MARC21, gestión bibliotecaria, repositorio digital y OPAC | Java, Spring Boot, Angular, PostgreSQL, RDF, Docker Compose |
+| [Lúmina](https://github.com/rodolfo99/catalogadorbusc) | Búsqueda semántica y recomendación de libros por contenido y filtrado colaborativo | Spring Boot, Angular, PostgreSQL, pgvector, Ollama, Docker Compose |
 | [SIABUC Helpdesk](https://github.com/rodolfo99/helpdesk-siabuc) | Tickets y SLA, pólizas, bolsas de tiempo por licencia y configuración SMTP | Java, Spring Boot, Angular, PostgreSQL, Docker Compose |
 | [Spring Data GraphDB](https://github.com/rodolfo99/Spring-Data-GraphDB) | Web Semántica / RDF | Spring Boot, GraphDB, RDF4J, Angular |
 | [CRUD Solr](https://github.com/rodolfo99/CRUD-Solr-con-cliente-angular) | Búsqueda | Spring Boot, Apache Solr, Angular |
@@ -207,6 +228,8 @@ Proyecto semilla de un **MMORPG 3D inspirado en Sword Art Online**, con servidor
 Palabras clave respaldadas por los proyectos enlazados:
 
 **Ingeniería de software · Java · Spring Boot · Angular · TypeScript · APIs REST · GraphQL · PostgreSQL · Apache Solr · Neo4j · GraphDB · Web Semántica / Semantic Web · RDF · RDF4J · SPARQL · MARC21 · BIBFRAME · Docker Compose · Maven**
+
+En **Lúmina** uso Qwen3 Embedding con Ollama para representar cada libro como un vector. Con **pgvector** calculo la similitud del coseno en PostgreSQL. Si Ollama no está disponible, el recomendador compara las palabras de las fichas mediante **TF-IDF**.
 
 **Integración de modelos de lenguaje (LLM):** Spring AI · Ollama, aplicada a diálogos de NPC en el prototipo Aincrad.
 
